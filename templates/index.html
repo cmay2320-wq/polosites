@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Polosites</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <h1>Polosites</h1>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h2>
+            Your Business.<br>
+            <span>Your Website.</span><br>
+            Your Success.
+        </h2>
+        <p>We build websites that build businesses.</p>
+    </div>
+
+    <div class="hero-image">
+        <img src="{{ url_for('static', filename='images/promo.png') }}">
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <div class="feature">🚀 Modern Design</div>
+    <div class="feature">📱 Mobile Friendly</div>
+    <div class="feature">📈 SEO Optimized</div>
+    <div class="feature">🔒 Secure & Reliable</div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing">
+
+    <h2>Choose Your Package</h2>
+
+    <div class="pricing-grid">
+
+        <div class="card starter">
+            <h3>Starter Kit</h3>
+            <h1>R500</h1>
+            <ul>
+                <li>Simple AI Design</li>
+                <li>Limited Functionality</li>
+                <li>Same Amazing Quality</li>
+            </ul>
+        </div>
+
+        <div class="card business">
+            <h3>Business Kit</h3>
+            <h1>R2000</h1>
+            <ul>
+                <li>Custom Configurations</li>
+                <li>Advanced Features</li>
+                <li>Cross Platform Website</li>
+                <li>Database Integration</li>
+            </ul>
+        </div>
+
+        <div class="card polo">
+            <h3>Polo Kit</h3>
+            <h1>R4000</h1>
+            <ul>
+                <li>Full Configuration</li>
+                <li>API Integration</li>
+                <li>Custom Domain</li>
+                <li>SEO Optimized</li>
+                <li>Database Setup</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <div class="warranty-box">
+        <h3>1 YEAR FREE WEB WARRANTY & ASSISTANCE</h3>
+        <p>All packages include bug fixes, monitoring & full support.</p>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+    <h2>Let’s Build Something Great</h2>
+    <p>📞 0603032664</p>
+    <p>📧 cmay2320@gmail.com</p>
+    <a href="https://wa.me/27603032664" class="whatsapp">Chat on WhatsApp</a>
+</section>
+
+</body>
+</html>

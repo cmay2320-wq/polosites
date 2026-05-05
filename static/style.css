@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #050b18;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    text-align: center;
+    padding: 20px;
+    font-size: 26px;
+    color: #00c3ff;
+}
+
+/* HERO */
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    gap: 40px;
+}
+
+.hero-text {
+    max-width: 500px;
+}
+
+.hero-text h2 {
+    font-size: 40px;
+}
+
+.hero-text span {
+    color: #00c3ff;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.feature {
+    background: #0d1b2a;
+    padding: 15px 25px;
+    border-radius: 10px;
+}
+
+/* PRICING */
+.pricing {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.pricing-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+/* CARDS */
+.card {
+    background: #0d1b2a;
+    padding: 25px;
+    border-radius: 15px;
+    width: 280px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* COLORS */
+.starter { border: 2px solid #00c3ff; }
+.business { border: 2px solid #4cc9f0; }
+.polo { border: 2px solid #9d4edd; }
+
+/* WARRANTY */
+.warranty-box {
+    margin-top: 40px;
+    padding: 20px;
+    border: 1px solid #00c3ff;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    padding: 40px;
+    background: #020617;
+}
+
+/* 📱 MOBILE FIX */
+@media (max-width: 768px) {
+    .hero-text h2 {
+        font-size: 28px;
+    }
+}
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
