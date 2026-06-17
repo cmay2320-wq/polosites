@@ -1,20 +1,18 @@
-// Fade in page
-document.body.style.opacity = 0;
+function sendPackage(packageName){
 
-window.onload = () => {
-    document.body.style.transition = "1s";
-    document.body.style.opacity = 1;
-};
+    let whatsappNumber = "0603032664";
 
-// Card hover glow
-const cards = document.querySelectorAll(".card");
+    let message =
+    "Hello PoloSites,%0A%0A" +
+    "I would like to enquire about the " +
+    packageName +
+    " package.%0A%0APlease contact me with more information.";
 
-cards.forEach(card => {
-    card.addEventListener("mouseenter", () => {
-        card.style.boxShadow = "0 0 20px #00c3ff";
-    });
+    let url =
+    "https://wa.me/" +
+    whatsappNumber +
+    "?text=" +
+    message;
 
-    card.addEventListener("mouseleave", () => {
-        card.style.boxShadow = "none";
-    });
-});
+    window.open(url, "_blank");
+}

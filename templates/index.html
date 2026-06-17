@@ -1,97 +1,195 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
-    <meta charset="UTF-8">
-    <title>Polosites</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>PoloSites | Premium Website Design</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-<header class="navbar">
-    <h1>Polosites</h1>
-</header>
+<!-- NAVIGATION -->
 
-<!-- HERO -->
-<section class="hero">
-    <div class="hero-text">
-        <h2>
-            Your Business.<br>
-            <span>Your Website.</span><br>
-            Your Success.
-        </h2>
-        <p>We build websites that build businesses.</p>
+<nav>
+    <div class="logo">POLOSITES</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#about">About</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Websites That Turn Visitors Into Customers</h1>
+
+        <p>
+            Professional, modern and high-converting websites
+            built for businesses that want to stand out online.
+        </p>
+
+        <a href="#packages" class="btn">
+            View Packages
+        </a>
+
     </div>
 
-    <div class="hero-image">
-        <img src="{{ url_for('static', filename='images/promo.png') }}">
-    </div>
 </section>
 
-<!-- FEATURES -->
-<section class="features">
-    <div class="feature">🚀 Modern Design</div>
-    <div class="feature">📱 Mobile Friendly</div>
-    <div class="feature">📈 SEO Optimized</div>
-    <div class="feature">🔒 Secure & Reliable</div>
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2>Why Choose PoloSites?</h2>
+
+    <p>
+        At PoloSites, we don't just build websites—we create digital experiences.
+        Every website is designed to look premium, load fast, work perfectly on
+        mobile devices, and help your business attract more customers.
+    </p>
+
 </section>
 
-<!-- PRICING -->
-<section class="pricing">
+<!-- PACKAGES -->
+
+<section class="packages" id="packages">
 
     <h2>Choose Your Package</h2>
 
-    <div class="pricing-grid">
+    <div class="package-container">
 
-        <div class="card starter">
+        <!-- STARTER -->
+
+        <div class="card">
+
             <h3>Starter Kit</h3>
-            <h1>R500</h1>
+
+            <div class="price">
+                Starting From <span>R300</span>
+            </div>
+
+            <p>
+                Perfect for individuals, startups, and small businesses wanting
+                a professional online presence without breaking the budget.
+            </p>
+
             <ul>
-                <li>Simple AI Design</li>
-                <li>Limited Functionality</li>
-                <li>Same Amazing Quality</li>
+                <li>✔ 1 Modern Landing Page</li>
+                <li>✔ Mobile Responsive Design</li>
+                <li>✔ Contact Section</li>
+                <li>✔ Fast Loading Website</li>
+                <li>✔ Professional Layout</li>
+                <li>✔ Basic SEO Setup</li>
             </ul>
+
+            <button onclick="sendPackage('Starter Kit - R300')">
+                Select Package
+            </button>
+
         </div>
 
-        <div class="card business">
+        <!-- BUSINESS -->
+
+        <div class="card featured">
+
+            <div class="popular">MOST POPULAR</div>
+
             <h3>Business Kit</h3>
-            <h1>R2000</h1>
+
+            <div class="price">
+                Starting From <span>R700</span>
+            </div>
+
+            <p>
+                Built for growing businesses that want to establish authority,
+                generate leads, and impress customers.
+            </p>
+
             <ul>
-                <li>Custom Configurations</li>
-                <li>Advanced Features</li>
-                <li>Cross Platform Website</li>
-                <li>Database Integration</li>
+                <li>✔ Everything in Starter Kit</li>
+                <li>✔ Up To 5 Pages</li>
+                <li>✔ Professional Business Design</li>
+                <li>✔ Contact Forms</li>
+                <li>✔ Google Maps Integration</li>
+                <li>✔ Basic API intergration</li>
+                <li>✔ Enhanced SEO</li>
+                <li>✔ Premium Animations</li>
             </ul>
+
+            <button onclick="sendPackage('Business Kit - R700')">
+                Select Package
+            </button>
+
         </div>
 
-        <div class="card polo">
+        <!-- POLO -->
+
+        <div class="card premium">
+
             <h3>Polo Kit</h3>
-            <h1>R4000</h1>
+
+            <div class="price">
+                Starting From <span>R1500</span>
+            </div>
+
+            <p>
+                The ultimate package for businesses that want a premium,
+                luxury-grade website capable of dominating their market.
+            </p>
+
             <ul>
-                <li>Full Configuration</li>
-                <li>API Integration</li>
-                <li>Custom Domain</li>
-                <li>SEO Optimized</li>
-                <li>Database Setup</li>
+                <li>✔ Everything in Business Kit</li>
+                <li>✔ Custom Premium Design</li>
+                <li>✔ Unlimited Pages</li>
+                <li>✔ Advanced SEO Setup</li>
+                <li>✔ WhatsApp Integration</li>
+                <li>✔ Booking Systems</li>
+                <li>✔ E-Commerce Ready</li>
+                <li>✔ Advanced Animations</li>
+                <li>✔ Priority Support</li>
+                <li>✔ And much more</li>
             </ul>
+
+            <button onclick="sendPackage('Polo Kit - R1500')">
+                Select Package
+            </button>
+
         </div>
 
     </div>
 
-    <div class="warranty-box">
-        <h3>1 YEAR FREE WEB WARRANTY & ASSISTANCE</h3>
-        <p>All packages include bug fixes, monitoring & full support.</p>
-    </div>
-
 </section>
 
-<!-- CONTACT -->
-<section class="contact">
-    <h2>Let’s Build Something Great</h2>
-    <p>📞 0603032664</p>
-    <p>📧 cmay2320@gmail.com</p>
-    <a href="https://wa.me/27603032664" class="whatsapp">Chat on WhatsApp</a>
-</section>
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>POLOSITES</h2>
+
+    <p>
+        Premium Website Design Solutions
+        
+    </p>
+    <p>
+        Contact: 0603032664
+    </p>    
+    <p>
+        Email: Polosotes19@gmail.com
+    </p>    
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
 
 </body>
 </html>
